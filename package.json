@@ -1,0 +1,20 @@
+{
+  "name": "hola-mundo-cicd",
+  "version": "1.0.0",
+  "description": "Práctica final DevOps: CI/CD con GitHub Actions",
+  "main": "src/server.js",
+  "private": true,
+  "scripts": {
+    "start": "node src/server.js",
+    "test": "node --test"
+  },
+  "engines": {
+    "node": ">=24"
+  },
+  "dependencies": {
+    "express": "^5.3.0"
+  },
+  "devDependencies": {
+    "supertest": "^7.3.2"
+  }
+}
