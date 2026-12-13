@@ -31,7 +31,7 @@ En GitHub, *Settings → Secrets and variables → Actions*:
 
 | Tipo     | Nombre               | Valor                                          |
 |----------|----------------------|------------------------------------------------|
-| Variable | `DOCKERHUB_USERNAME` | Usuario de Docker Hub                          |
+| Secret   | `DOCKERHUB_USERNAME` | Usuario de Docker Hub                          |
 | Secret   | `DOCKERHUB_TOKEN`    | Token de Docker Hub con permiso Read & Write   |
 | Secret   | `RENDER_DEPLOY_HOOK` | Deploy Hook del servicio de Render             |
 
