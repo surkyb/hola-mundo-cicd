@@ -2,6 +2,10 @@
 
 Práctica final de DevOps: aplicación web en Node.js (Express) con pruebas, Docker y GitHub Actions.
 
+**Aplicación en producción:** https://hola-mundo-cicd-ae2g.onrender.com/
+
+Diseño de la página generado con Lovable.
+
 ## Ejecutar
 
 ```bash

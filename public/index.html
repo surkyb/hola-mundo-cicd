@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hola Mundo · Retro Laptop</title>
+<meta name="description" content="Hola Mundo en cristal líquido dentro de una laptop de los 90.">
+<style>
+*{box-sizing:border-box;margin:0}
+html,body{height:100%;background:#000;color:#8a8a80}
+body{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2.2rem;min-height:100vh;padding:4vh 4vw;font:12px/1.4 ui-monospace,Menlo,Consolas,monospace;overflow-x:hidden}
+.lap{width:min(92vw,720px,68vh);font-size:min(2.1vw,15px)}
+.lid{background:linear-gradient(160deg,#e9e1c9,#cfc5a8 60%,#b9ae8f);border-radius:1.6em 1.6em .5em .5em;padding:2.2em 2.4em 1.4em;box-shadow:inset 0 .25em 0 #f6f0dc,inset 0 -.4em .8em #a69a7a,0 2em 4em -1em #0008}
+.brand{display:flex;justify-content:space-between;align-items:center;margin-top:1em;color:#7d735a;font:700 .8em/1 ui-monospace,monospace;letter-spacing:.3em}
+.led{display:flex;align-items:center;gap:.6em}
+.led b{width:.8em;height:.8em;border-radius:50%;background:#5f6;box-shadow:0 0 .6em #5f6,0 0 1.4em #3f8;animation:led 3s infinite}
+@keyframes led{50%{opacity:.55}}
+.bezel{background:#2a2924;border-radius:1.4em;padding:1.1em;box-shadow:inset 0 0 0 .3em #3a382f,inset 0 .6em 1.2em #000}
+.crt{position:relative;aspect-ratio:4/3;border-radius:2.2em/2.6em;overflow:hidden;background:radial-gradient(ellipse at 50% 45%,#0c1a1c 0%,#050b0c 65%,#000 100%);box-shadow:inset 0 0 4em #000}
+.crt:after{content:"";position:absolute;inset:0;pointer-events:none;background:repeating-linear-gradient(0deg,#0007 0 2px,transparent 2px 4px),radial-gradient(ellipse at 30% 20%,#ffffff1c,transparent 40%),radial-gradient(ellipse,transparent 55%,#000c 100%);animation:flick 6s infinite}
+@keyframes flick{48%{opacity:1}50%{opacity:.85}52%{opacity:1}}
+.crt svg{position:absolute;inset:8% 4%;width:92%;height:84%;overflow:visible;filter:drop-shadow(0 0 .8em #2fd08a55)}
+.set{transform-box:fill-box;transform-origin:center;transform:rotate(-5deg);animation:sway 6s ease-in-out infinite}
+@keyframes sway{0%,100%{transform:rotate(-7deg) translateY(-4px)}50%{transform:rotate(-2deg) translateY(4px)}}
+.ch{transform-box:fill-box;transform-origin:center;rotate:var(--r);animation:bob 4s ease-in-out infinite;animation-delay:var(--d)}
+@keyframes bob{50%{translate:0 -6px}}
+use{fill:none;stroke-linecap:round;stroke-linejoin:round}
+.l1{stroke:url(#edge);stroke-width:36}
+.l2{stroke:url(#liq);stroke-width:30;filter:url(#swirl)}
+.l3{stroke:#d8fff0;stroke-width:9;opacity:.55;filter:url(#soft);translate:-5px -6px}
+.l4{stroke:#fff;stroke-width:3;opacity:.9;translate:-7px -9px}
+.l5{stroke:#1a7cff;stroke-width:44;opacity:.25;filter:url(#soft)}
+.base{margin:-.2em 2% 0;background:linear-gradient(#ddd4b8,#c4b997);border-radius:.4em .4em 1.4em 1.4em;padding:1.4em 2em 1.2em;box-shadow:inset 0 .25em 0 #f3ecd6,0 1.6em 3em -1em #000a;transform:perspective(60em) rotateX(18deg);transform-origin:top}
+.kb{display:grid;grid-template-columns:repeat(14,1fr);gap:.35em;background:#a99e80;padding:.5em;border-radius:.4em}
+.kb i{aspect-ratio:1.1;background:linear-gradient(#efe8d2,#d2c8a8);border-radius:.25em;box-shadow:0 .2em 0 #8c8266,inset 0 -.15em 0 #bfb594}
+.kb .sp{grid-column:4/12;aspect-ratio:auto;height:1.6em}
+.row{display:flex;justify-content:space-between;align-items:center;margin-top:1em}
+.pad{width:22%;aspect-ratio:1.7;background:#c2b896;border-radius:.4em;box-shadow:inset 0 .15em .3em #8c8266}
+.fd{width:24%;height:.9em;background:#3b382f;border-radius:.2em;box-shadow:inset 0 .2em .3em #000;position:relative}
+.fd:after{content:"";position:absolute;right:6%;top:-.6em;width:1.4em;height:.45em;background:#b2a888;border-radius:.1em}
+.vent{width:24%;height:.9em;background:repeating-linear-gradient(90deg,#8c8266 0 .2em,transparent .2em .55em)}
+footer{letter-spacing:.15em;font-size:clamp(10px,1.6vw,12px);color:#6d6d66;text-align:center}
+@media (prefers-reduced-motion:reduce){*,*:after{animation:none!important}}
+</style>
+</head>
+<body>
+<main class="lap" aria-label="Laptop retro mostrando Hola Mundo">
+<div class="lid"><div class="bezel"><div class="crt">
+<svg viewBox="0 0 560 290" role="img" aria-label="Hola Mundo"><defs><path id="H" d="M22 28V112M78 28V112M22 70H78"/><path id="o" d="M24 88a26 26 0 1 0 52 0a26 26 0 1 0-52 0"/><path id="l" d="M50 24V112"/><path id="a" d="M74 66V112M74 89a24 24 0 1 1-48 0a24 24 0 1 1 48 0"/><path id="M" d="M16 112V30L50 74L84 30V112"/><path id="u" d="M24 64V88a26 26 0 0 0 52 0M76 64V112"/><path id="n" d="M24 112V64M24 90a26 26 0 0 1 52 0V112"/><path id="d" d="M76 24V112M76 89a24 24 0 1 1-48 0a24 24 0 1 1 48 0"/>
+<linearGradient id="edge" gradientUnits="userSpaceOnUse" x1="0" y1="20" x2="100" y2="120"><stop offset="0" stop-color="#7fe0ff"/><stop offset=".5" stop-color="#1b4fd1"/><stop offset="1" stop-color="#1c9a3a"/></linearGradient>
+<linearGradient id="liq" gradientUnits="userSpaceOnUse" x1="10" y1="20" x2="40" y2="120"><stop offset="0" stop-color="#c9f7ff"/><stop offset=".25" stop-color="#3cc24a"/><stop offset=".45" stop-color="#2a6cf0"/><stop offset=".6" stop-color="#9ff59a"/><stop offset=".8" stop-color="#1d3fb8"/><stop offset="1" stop-color="#4fe07a"/></linearGradient>
+<filter id="swirl" filterUnits="userSpaceOnUse" x="-20" y="0" width="140" height="150"><feTurbulence type="fractalNoise" baseFrequency=".035" numOctaves="2" seed="7"/><feDisplacementMap in="SourceGraphic" scale="26" xChannelSelector="R" yChannelSelector="G" result="d"/><feComposite in="d" in2="SourceGraphic" operator="in" result="c"/><feGaussianBlur in="SourceAlpha" stdDeviation="4" result="b"/><feSpecularLighting in="b" surfaceScale="6" specularConstant="1.1" specularExponent="28" lighting-color="#fff" result="s"><fePointLight x="-200" y="-300" z="300"/></feSpecularLighting><feComposite in="s" in2="SourceAlpha" operator="in" result="s2"/><feMerge><feMergeNode in="c"/><feMergeNode in="s2"/></feMerge></filter>
+<filter id="soft" filterUnits="userSpaceOnUse" x="-20" y="0" width="140" height="150"><feGaussianBlur stdDeviation="2.2"/></filter></defs>
+<g class="set"><g transform="scale(.9)"><g class="ch" style="--r:-9deg;--d:0.00s"><g transform="translate(131.1 0)"><use href="#H" class="l5"/><use href="#H" class="l1"/><use href="#H" class="l2"/><use href="#H" class="l3"/><use href="#H" class="l4"/></g></g><g class="ch" style="--r:7deg;--d:-0.37s"><g transform="translate(231.1 0)"><use href="#o" class="l5"/><use href="#o" class="l1"/><use href="#o" class="l2"/><use href="#o" class="l3"/><use href="#o" class="l4"/></g></g><g class="ch" style="--r:-4deg;--d:-0.74s"><g transform="translate(311.1 0)"><use href="#l" class="l5"/><use href="#l" class="l1"/><use href="#l" class="l2"/><use href="#l" class="l3"/><use href="#l" class="l4"/></g></g><g class="ch" style="--r:11deg;--d:-1.11s"><g transform="translate(391.1 0)"><use href="#a" class="l5"/><use href="#a" class="l1"/><use href="#a" class="l2"/><use href="#a" class="l3"/><use href="#a" class="l4"/></g></g></g><g transform="scale(.9)"><g class="ch" style="--r:6deg;--d:-1.48s"><g transform="translate(61.1 135)"><use href="#M" class="l5"/><use href="#M" class="l1"/><use href="#M" class="l2"/><use href="#M" class="l3"/><use href="#M" class="l4"/></g></g><g class="ch" style="--r:-8deg;--d:-1.85s"><g transform="translate(161.1 135)"><use href="#u" class="l5"/><use href="#u" class="l1"/><use href="#u" class="l2"/><use href="#u" class="l3"/><use href="#u" class="l4"/></g></g><g class="ch" style="--r:10deg;--d:-2.22s"><g transform="translate(261.1 135)"><use href="#n" class="l5"/><use href="#n" class="l1"/><use href="#n" class="l2"/><use href="#n" class="l3"/><use href="#n" class="l4"/></g></g><g class="ch" style="--r:-5deg;--d:-2.59s"><g transform="translate(361.1 135)"><use href="#d" class="l5"/><use href="#d" class="l1"/><use href="#d" class="l2"/><use href="#d" class="l3"/><use href="#d" class="l4"/></g></g><g class="ch" style="--r:7deg;--d:-2.96s"><g transform="translate(461.1 135)"><use href="#o" class="l5"/><use href="#o" class="l1"/><use href="#o" class="l2"/><use href="#o" class="l3"/><use href="#o" class="l4"/></g></g></g></g></svg>
+</div></div>
+<div class="brand"><span>RETRO·BOOK 486</span><span class="led"><b></b>POWER</span></div></div>
+<div class="base"><div class="kb"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i class="sp"></i></div><div class="row"><span class="vent"></span><span class="pad"></span><span class="fd"></span></div></div>
+</main>
+<footer>GitHub Actions · Docker · Render</footer>
+</body>
+</html>
